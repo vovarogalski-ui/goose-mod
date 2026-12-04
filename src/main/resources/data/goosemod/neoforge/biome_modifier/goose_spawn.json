@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:river",
+    "minecraft:swamp"
+  ],
+  "spawners": {
+    "type": "goosemod:goose",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}
