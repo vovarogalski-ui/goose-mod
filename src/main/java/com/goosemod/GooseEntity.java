@@ -63,7 +63,7 @@ public class GooseEntity extends PathfinderMob {
     public static boolean checkGooseSpawnRules(EntityType<GooseEntity> type, LevelAccessor level,
                                                MobSpawnType reason, BlockPos pos, RandomSource random) {
         return level.getBlockState(pos.below()).is(BlockTags.ANIMALS_SPAWNABLE_ON)
-                && Animal.isBrightEnoughToSpawn(level, pos);
+                && level.getRawBrightness(pos, 0) > 8;
     }
 
     @Override
